@@ -128,8 +128,8 @@ autonomous-finance-clerk/
 
 ### 1. Clone & Install
 ```bash
-git clone https://github.com/binitrajput/autonomous-finance-clerk.git
-cd autonomous-finance-clerk
+git clone https://github.com/Sunculp09/Autonomous-Clerk-Agent.git
+cd Autonomous-Clerk-Agent
 
 # Create virtual environment
 python3 -m venv .venv
@@ -192,6 +192,6 @@ Covers happy-path approval, auto-approval under threshold, duplicate blocking, m
 
 The repository includes a multi-stage [`Dockerfile`](Dockerfile) (builds `frontend/dist` with Node and serves via `uvicorn api.server:app`) and [`render.yaml`](render.yaml):
 
-1. Connect `binitrajput/autonomous-finance-clerk` (`main` branch) on **Render** (Docker Web Service) or any container host.
+1. Connect `Sunculp09/Autonomous-Clerk-Agent` (`main` branch) on **Render** (Docker Web Service) or any container host.
 2. Configure environment variables (`DATABASE_URL`, `MODEL_NAME`, `GROQ_API_KEY` or `GEMINI_API_KEY`, `JWT_SECRET`, and optional `GOOGLE_CLIENT_ID`, `SUPABASE_URL`, `SUPABASE_SECRET_KEY`, `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`).
 3. Deploy — health check is exposed at `GET /api/health`.

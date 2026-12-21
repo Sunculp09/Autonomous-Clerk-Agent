@@ -13,8 +13,8 @@ Submitted in partial fulfillment of the requirements for the evaluation of the B
 
 | S. No. | Student Name | Roll Number | Branch / Specialization |
 |:---:|:---|:---:|:---|
-| 1 | **Binit Rajput** | `123109039` | Industrial Internet of Things |
-| 2 | **Harsh** | `123109014` | Industrial Internet of Things |
+| 1 | **[Student name]** | `[Roll number]` | Industrial Internet of Things |
+| 2 | **[Student name]** | `[Roll number]` | Industrial Internet of Things |
 
 **Under the Supervision of:**  
 **Prof. Rajoo Pandey**  
@@ -37,8 +37,8 @@ All architectural specifications, database schemas, API contracts, security anal
 
 | Student Signature | Student Signature |
 |:---|:---|
-| **Binit Rajput** | **Harsh** |
-| Roll No.: `123109039` | Roll No.: `123109014` |
+| **[Student name]** | **[Student name]** |
+| Roll No.: `[Roll number]` | Roll No.: `[Roll number]` |
 | Industrial Internet of Things | Industrial Internet of Things |
 | Dept. of ECE, NIT Kurukshetra | Dept. of ECE, NIT Kurukshetra |
 
@@ -61,8 +61,8 @@ We extend our sincere thanks to the faculty and staff of the **Department of Ele
 
 We also acknowledge the open-source communities behind FastAPI, React, TypeScript, Vite, Tailwind CSS, LiteLLM, PyMuPDF, pdfplumber, RapidOCR, Psycopg, and Pytest, whose foundational tools enabled the construction of a reproducible, model-agnostic, and cloud-ready Accounts Payable automation platform. Finally, we thank our peers and families for their constant support during development and testing.
 
-**Binit Rajput (`123109039`)**  
-**Harsh (`123109014`)**
+**[Student name]**  
+**[Student name]**
 
 ---
 
@@ -218,7 +218,7 @@ To overcome these limitations, the **Autonomous Finance Clerk** was architected 
 
 ### 1.5 Scope & Quantitative Codebase Overview
 
-The implemented repository in `/Users/Binit/Desktop/Projects/autonomous-finance-clerk` encompasses a complete backend API, autonomous agent engine, tool suite, dual database layer, React/TypeScript single-page application, sample enterprise PDF/JSON fixtures, container deployment manifests, and automated scenario test suite. Table 1.1 summarizes the verified codebase footprint measured directly in the workspace.
+The implemented repository encompasses a complete backend API, autonomous agent engine, tool suite, dual database layer, React/TypeScript single-page application, sample enterprise PDF/JSON fixtures, container deployment manifests, and automated scenario test suite. Table 1.1 summarizes the verified codebase footprint measured directly in the workspace.
 
 **Table 1.1: Quantitative Summary of the Implemented Workspace Codebase**
 
@@ -1082,4 +1082,4 @@ Based directly on the codebase evaluation in Chapters 4, 7, and 8, seven high-im
 
 ---
 
-*End of Academic Project Evaluation Report — Generated directly from source verification of `/Users/Binit/Desktop/Projects/autonomous-finance-clerk`.*
+*End of Academic Project Evaluation Report — Generated directly from source verification of the project workspace.*

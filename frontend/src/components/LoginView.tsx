@@ -282,7 +282,7 @@ export function LoginView({ onEnterDemo, onAuthSuccess }: LoginViewProps) {
                       required
                       value={name}
                       onChange={(e) => setName(e.target.value)}
-                      placeholder="Binit Rajput"
+                      placeholder="Your name"
                       className="w-full rounded-lg border border-[#E2E8F0] py-2 pl-8 pr-3 text-xs text-[#172033] focus:border-[#111827] focus:outline-none"
                     />
                   </div>
